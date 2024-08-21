@@ -28,3 +28,12 @@ So. They decide they need to be cheap, they need to be fast with drive throughs,
 * Low Effort: Sure, customers can choose from the menu like normal people. OR, they could have meal plans, with something unique being served as frequently as possible, or the ol' reliable. Configured on the website. 
 * Taste: THIS IS A CHIEF PRIORITY OF THIS COMPANY. To appeal to a larger audience rather than just vegetarians despite having vegetarian food options, they have options that emulate meat (healthily though, just make something up it's not a big deal) or non-meat options that taste great. 
 
+So they get to work. With a combination of savings and loans, they open their first location. Their business model centers around having each individual location serving as a staple of the city (kind of like how everyone in Baytown likes Cane's, because how couldn't you?). They are an immediate success in the area, allowing them to expand their central location to handle increasing demand. Starting off as a small business, but soon enough they're pulling from the local high school as a workforce, and they are making bank. 
+
+With the money they've saved, they open another location, decked out in the final design (also they renovate the first one). Both are in ideal positions in different high-population cities but in the same region. Immediately the second one is also a success. 
+
+Seeing the success, some investors get interested. They pay to set up locations and get a percent of the profit, simple business. Suddenly they're a chain, with a location in every major city in Texas (because that's where they started, yay Texas). 
+
+But looking back to their core goals, they focus instead on slowing down this expansion and making deals with both local farms and setting up transit across the country to other farms. Purpose-built shipping specifically for this company's goods, getting it delivered fast to every location. With abundant supply, prices can go down and therefore they pull in more customers. Rapidly the company is expanding more and more, with word of mouth as well as both generic and purpose-built advertisements aimed at generating life-long customers. And it works. 
+
+So they go national. 
