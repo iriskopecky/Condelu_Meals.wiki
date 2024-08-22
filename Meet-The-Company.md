@@ -37,3 +37,5 @@ Seeing the success, some investors get interested. They pay to set up locations 
 But looking back to their core goals, they focus instead on slowing down this expansion and making deals with both local farms and setting up transit across the country to other farms. Purpose-built shipping specifically for this company's goods, getting it delivered fast to every location. With abundant supply, prices can go down and therefore they pull in more customers. Rapidly the company is expanding more and more, with word of mouth as well as both generic and purpose-built advertisements aimed at generating life-long customers. And it works. 
 
 So they go national. 
+
+Enter present day (2024), with the company actively trying to get more locations in populated areas and more farms partnered with. Investers are the current plan for locations, with the company itself investing in improving their infrastructure to account for ever increasing demand and a business model focused on quality and volume at once (no small feat). 
