@@ -3,6 +3,10 @@ It is important to develop an entire company and brand identity for this website
 
 ## Basic Branding
 * Name: 
+    * represent three pinnacles: healthy, premium, convenient
+    * Convenientlydeluxe
+    * Convenientlydeluxemeals
+    * Condelmeals
 * Tagline: Where premium healthy meals never exclude convenience.
 * Owners: 
     * Joseph Kopecky
