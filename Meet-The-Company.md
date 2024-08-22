@@ -3,7 +3,7 @@ It is important to develop an entire company and brand identity for this website
 
 ## Basic Branding
 * Name: 
-* Tagline: 
+* Tagline: Where a premium healthy meal does not exclude convenience.
 * Owners: 
     * Joseph Kopecky
     * Allen Chen
