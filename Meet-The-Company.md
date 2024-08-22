@@ -9,6 +9,14 @@ It is important to develop an entire company and brand identity for this website
     * Allen Chen
     * Khyati Singh 
 * Colors: 
+    * Primary: Pale blue-green background, with a darker shade for some sections as a form of dark theme contrast. 
+        * #8FFFBE (light), #006438 (dark)
+    * Secondary/Accent: Purple
+        * #780045
+    * Black: font color main
+        * #05000D
+    * White: font color secondary (in dark theme sections)
+        * #EBEEFF
 
 
 ## The Story
