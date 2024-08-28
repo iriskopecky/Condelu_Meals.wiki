@@ -31,3 +31,6 @@
     * Counter/Drive Through Staff
     * Janitor/cleaning
     * Manager
+
+# Additional Nice-To-Haves
+* Sound Design
