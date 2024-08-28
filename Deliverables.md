@@ -5,4 +5,29 @@
 * Vegetarian theme
 * Emphasize unique approach
 
-#Specific Deliverables 
+#Specific Deliverables
+
+* Menu
+    * Display all items by category (stored on server in a database)
+    * Allow signed in users to review individual items.
+* Online Ordering
+    * Pick from menu (basic)
+    * Meal plan (account perk)
+        * Unique pick (random, preserving variety)
+        * Ol' reliable set
+* Info for new customers
+    * Farm to plate
+    * Prepared fresh, no storing of individual pre-done meals
+    * Sustainability plan/commitment
+    * Show a picture of a location, portraying an interesting drive-through setup
+    * Sign up option
+* Account configuration
+    * Secure sign in/sign up
+    * Store meal plans on account
+    * Store payment information
+* Job Applications
+    * Supply Shipping Driver
+    * Cook
+    * Counter/Drive Through Staff
+    * Janitor/cleaning
+    * Manager
