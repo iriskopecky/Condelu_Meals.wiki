@@ -5,7 +5,7 @@
 * Vegetarian theme
 * Emphasize unique approach
 
-#Specific Deliverables
+# Specific Deliverables
 
 * Menu
     * Display all items by category (stored on server in a database)
