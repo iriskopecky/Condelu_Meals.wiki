@@ -20,6 +20,10 @@
         * Page dedicated to honoring partner farms and organizations
     * Prepared fresh, no storing of individual pre-done meals
     * Sustainability plan/commitment
+        * No plastic. Period.
+        * Shipping fleet relies on electric cars
+        * Excess donated to local charities
+        * Link to submit a suggestion to improve their processes (shows consumers they care)
     * Show a picture of a location, portraying an interesting drive-through setup
     * Sign up option
 * Account configuration
