@@ -17,6 +17,7 @@
         * Ol' reliable set
 * Info for new customers
     * Farm to plate
+        * Page dedicated to honoring partner farms and organizations
     * Prepared fresh, no storing of individual pre-done meals
     * Sustainability plan/commitment
     * Show a picture of a location, portraying an interesting drive-through setup
